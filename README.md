@@ -1,3 +1,13 @@
+> ## ⏸️ This project is rested — decision by Gareth, 2026-12-28
+>
+> **Rested by Gareth's decision on 2026-12-28** (the same decision that rested `sfs-marketing-and-growth`). This repo is no longer being developed.
+>
+> Marketing for SmartFlow Systems is delivered by **SmartFlowSite** (funnel), **AI Creator OS** (content) and **SocialScaleBooster** (publishing). The unique tools from the marketing repos — the **UTM/QR generator**, the **Link-in-Bio builder** and the **OG image generator** — now live in **SmartFlowSite** as free tools (https://smartflowsite.pages.dev/tools/).
+>
+> Nothing here is deleted. The code is preserved as-is and this repo can be revived if a customer need appears.
+
+---
+
 # SFS Marketing Toolkit
 
 Part of the SmartFlow Systems ecosystem.
